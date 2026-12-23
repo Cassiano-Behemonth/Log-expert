@@ -44,8 +44,8 @@
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/Cassiano-Behemonth/app-coreano.git
-cd app-coreano
+git clone https://github.com/Cassiano-Behemonth/chongi-manager.git
+cd chongi-manager
 ```
 
 ### 2. Instalar as Dependências
