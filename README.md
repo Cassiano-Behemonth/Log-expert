@@ -1,7 +1,7 @@
 <div align="center">
 
-# 📱 Chongi-Manager (NFS-e & Comprovantes)
-### Organizador Inteligente e Offline de Fotos, Recibos & Comprovantes
+# 📦 Log-expert
+### Agrupador de fotos para recebimento de cargas
 
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -10,7 +10,7 @@
 [![Offline First](https://img.shields.io/badge/Storage-100%25%20Offline-10B981?style=for-the-badge)](https://dexie.org/)
 
 <p align="center">
-  <b>Um aplicativo mobile-first com design Bento Grid Dark para capturar, organizar, filtrar e compartilhar fotos de comprovantes e NFS-e de forma 100% offline.</b>
+  <b>Fotografe a carga no recebimento, agrupe as fotos por entrega e compartilhe o grupo inteiro ou só as fotos que escolher. Os dados ficam salvos no aparelho.</b>
 </p>
 
 </div>
@@ -21,9 +21,9 @@
 
 * 🍱 **Interface Bento Grid Dark:** Design minimalista e espaçoso inspirado em apps premium (*Raycast, Linear, Apple Fitness*), com cards arredondados, alto contraste e barra dock flutuante.
 * 📅 **Filtro por Data & Dia Específico:** Filtre instantaneamente por data selecionando um dia no calendário ou usando atalhos rápidos (*Hoje, Ontem, Últimos 7 dias*).
-* 🏷️ **Organização por Apelidos e Pastas:** Cadastro ágil focando no nome amigável do serviço (ex: *"Reforma Escritório"*, *"Conserto Ar Condicionado"*), número da NF e categorização em pastas físicas no aparelho.
+* 🏷️ **Organização por Apelidos e Pastas:** Cada recebimento vira um grupo de fotos com nome amigável, número da NF e categorização em pastas físicas no aparelho.
 * 📸 **Compressão de Fotos no Aparelho:** Otimização instantânea via Canvas que reduz imagens pesadas de câmeras sem perda visual, economizando até 85% de memória.
-* 🚀 **Compartilhamento & Download Direto:** Baixe fotos para a galeria ou compartilhe múltiplos comprovantes diretamente com WhatsApp, Email ou Google Drive em 1 clique.
+* 🚀 **Compartilhamento & Download Direto:** Baixe fotos para a galeria ou compartilhe em grupo ou individualmente com WhatsApp, Email ou Google Drive em 1 clique.
 * 🔒 **100% Offline & Privado:** Zero dependência de servidores externos. Todos os dados e imagens ficam salvos localmente na memória do aparelho.
 
 ---
@@ -44,8 +44,8 @@
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/Cassiano-Behemonth/chongi-manager.git
-cd chongi-manager
+git clone https://github.com/Cassiano-Behemonth/Log-expert.git
+cd Log-expert
 ```
 
 ### 2. Instalar as Dependências
